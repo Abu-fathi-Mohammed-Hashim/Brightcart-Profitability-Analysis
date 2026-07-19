@@ -49,5 +49,12 @@ Using **SQL**, **Microsoft Excel**, and **Power BI**, I checked and validated mu
   advertising platforms without significantly affecting overall business performance.
   
 ## Business Impact
-  The analysis demonstrated that improving profitability requires focusing on **cost optimization rather than revenue growth alone**.       By reducing shipping costs, improving sales channel efficiency, minimizing product returns, and reallocating marketing spend toward       high-performing advertising platforms, BrightCart can improve profit margins, increase marketing efficiency, and support sustainable      business growth.
+The analysis demonstrated that improving profitability requires focusing on **cost optimization rather than revenue growth alone**.By reducing shipping costs, improving sales channel efficiency, minimizing product returns, and reallocating marketing spend toward high-performing advertising platforms, BrightCart can improve profit margins, increase marketing efficiency, and support sustainable business growth.
+
+## Dashboard
+<img width="5852" height="3148" alt="dashboard1" src="https://github.com/user-attachments/assets/6382fd44-d985-46e8-bc0d-197fd1d85be3" />
+<img width="5904" height="3134" alt="Dashboard2" src="https://github.com/user-attachments/assets/010912da-78ef-4134-b64d-1484e8d9c255" />
+
+
+
   
